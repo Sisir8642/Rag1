@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-community
+pypdf
+pymupdf
+sentence-transformers #convert text to vector with maintaining the semantic knowledge
+faiss-cpu  #fast similarity search and nearest neighbor search
+chromadb  #A vector database that stores embeddings + metadata.
+langchain-groq
+python-dotenv
